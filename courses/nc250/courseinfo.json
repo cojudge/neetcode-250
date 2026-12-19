@@ -21,6 +21,26 @@
     "math-geometry",
     "bit-manipulation"
   ],
+  "category-labels": {
+    "arrays-hashing": "Arrays & Hashing",
+    "two-pointers": "Two Pointers",
+    "sliding-window": "Sliding Window",
+    "stack": "Stack",
+    "binary-search": "Binary Search",
+    "linked-list": "Linked List",
+    "trees": "Trees",
+    "heap": "Heap / Priority Queue",
+    "backtracking": "Backtracking",
+    "tries": "Tries",
+    "graphs": "Graphs",
+    "advanced-graphs": "Advanced Graphs",
+    "dp-1d": "1-D Dynamic Programming",
+    "dp-2d": "2-D Dynamic Programming",
+    "greedy": "Greedy",
+    "intervals": "Intervals",
+    "math-geometry": "Math & Geometry",
+    "bit-manipulation": "Bit Manipulation"
+  },
   "problems-of-category": {
     "arrays-hashing": [
       "concatenation-of-array",
